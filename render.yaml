@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: piko-backend
+    env: python
+    buildCommand: ""
+    startCommand: "python Dev.py"
+    plan: free
